@@ -1,0 +1,38 @@
+TITLE: Rectal cancer MRI explained: ESGAR 2026 guidelines, MERCURY and MERCURY II
+
+Rectal cancer MRI explained: how one scan decides the operation. The 2026 ESGAR consensus on primary staging and restaging, the MERCURY and MERCURY II studies, QuickSilver and the ESMO 2025 high-risk features, in 10 minutes.
+
+Chapters
+0:00 Introduction
+0:27 Why MRI decides · The operation is planned on one scan
+1:00 MERCURY · The study that proved MRI
+2:29 The scan · ESGAR 2026: how to acquire it
+3:07 Primary staging · ESGAR 2026 Part I: the checklist
+5:17 MERCURY II · The low rectum and the sphincters
+6:21 MRI to treatment · Risk groups: ESMO and QuickSilver
+7:20 Restaging · ESGAR 2026 Part II: after neoadjuvant therapy
+8:46 The report · What every report must say
+9:16 Take-home points
+
+Key numbers
+📊 MERCURY (BMJ 2006, 679 patients): MRI specificity for a clear margin 92%; MRI and histology agreed on depth of spread within 0.5 mm (Radiology 2007)
+📊 MERCURY 5-year (JCO 2014, 374 patients): overall survival 62.2% with an MRI-clear margin vs 42.2% when involved; local recurrence HR 3.50
+📊 MERCURY II (Ann Surg 2016, 279 low rectal cancers): positive margin 9.0% vs about 30% in earlier series; risk factors EMVI (OR 3.8), tumour under 4 cm from the anal verge (OR 3.4), anterior tumour (OR 2.8)
+📊 QuickSilver (JAMA Oncol 2019, 82 patients): MRI good-prognosis tumours operated directly, positive margin 4.9%
+📊 ESGAR 2026: sigmoid take-off defines the rectum; MRF involved at 1 mm or less ("threatened" dropped); one nodal call per patient; lateral nodes 7 mm or more; restaging with mandatory DWI and three response groups
+
+Subscribe for a landmark surgical trial every day.
+
+❓ Does your MDT use a structured rectal MRI report? Tell us in the comments.
+
+References
+MERCURY Study Group. Diagnostic accuracy of preoperative magnetic resonance imaging in predicting curative resection of rectal cancer. BMJ. 2006;333:779.
+MERCURY Study Group. Extramural depth of tumor invasion at thin-section MR in patients with rectal cancer. Radiology. 2007;243:132–139.
+Taylor FGM, Quirke P, Heald RJ, et al. Preoperative MRI assessment of circumferential resection margin predicts disease-free survival and local recurrence: 5-year follow-up results of the MERCURY study. J Clin Oncol. 2014;32:34–43.
+Battersby NJ, How P, Moran B, et al. Prospective validation of a low rectal cancer MRI staging system: the MERCURY II study. Ann Surg. 2016;263:751–760.
+Kennedy ED, Simunovic M, Jhaveri K, et al. The QuickSilver phase 2 nonrandomized clinical trial. JAMA Oncol. 2019;5:961–966.
+ESGAR rectal imaging guideline group. MRI to guide clinical management of rectal cancer: updated ESGAR consensus recommendations, Part I primary staging (Eur Radiol 2026;36(6):4592–4607) and Part II restaging and response evaluation (Eur Radiol 2026).
+Hofheinz R-D, Fokas E, Benhaim L, et al. Localised rectal cancer: ESMO Clinical Practice Guideline. Ann Oncol. 2025;36(9):1007–1024.
+For education only. Not medical advice.
+
+#rectalcancer #MRI #colorectalsurgery
