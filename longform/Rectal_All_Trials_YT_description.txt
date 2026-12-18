@@ -1,0 +1,87 @@
+TITLE:
+Every Landmark Trial in Rectal Cancer: 31 Trials from TME to Watch-and-Wait
+
+DESCRIPTION:
+31 trials took rectal cancer from local recurrence in 1 of 3 patients to organ preservation and immunotherapy alone. This video goes through every one of them in five chapters, with the key numbers animated for each trial.
+
+Chapters
+0:00 Introduction
+0:22 Chapter 1: Surgery
+0:26 Heald's TME
+0:47 MRC CLASICC
+1:10 COLOR II
+1:28 COREAN
+1:45 ACOSOG Z6051 & ALaCaRT
+2:09 ROLARR
+2:22 REAL
+2:48 JCOG0212
+3:15 Chapter 2: Radiotherapy
+3:19 Swedish Rectal Cancer Trial
+3:42 Dutch TME
+4:04 MRC CR07
+4:27 Polish I
+4:44 TROG 01.04
+5:04 Stockholm III
+5:24 Chapter 3: Chemoradiotherapy
+5:29 CAO/ARO/AIO-94
+5:52 EORTC 22921
+6:15 FFCD 9203
+6:33 ADORE
+6:49 CAO/ARO/AIO-04
+7:03 Chapter 4: Total neoadjuvant therapy
+7:08 CAO/ARO/AIO-12
+7:28 Polish II
+7:49 RAPIDO
+8:14 PRODIGE 23
+8:37 STELLAR
+8:56 PROSPECT
+9:20 Chapter 5: Organ preservation
+9:24 Habr-Gama: watch-and-wait
+9:41 GRECCAR 2
+10:00 OPRA
+10:22 OPERA
+10:38 STAR-TREC
+11:02 Dostarlimab in dMMR
+11:20 How we treat rectal cancer in 2026
+
+Subscribe for a landmark surgical trial every day.
+
+References
+Heald RJ, Ryall RD. Lancet 1986;1:1479-82 (TME)
+Guillou PJ, et al. Lancet 2005;365:1718-26; Jayne DG, et al. J Clin Oncol 2007;25:3061-8 (MRC CLASICC)
+van der Pas MH, et al. Lancet Oncol 2013;14:210-8; Bonjer HJ, et al. N Engl J Med 2015;372:1324-32 (COLOR II)
+Kang SB, et al. Lancet Oncol 2010; Jeong SY, et al. Lancet Oncol 2014;15:767-74 (COREAN)
+Fleshman J, et al. JAMA 2015;314:1346-55 (ACOSOG Z6051); Stevenson AR, et al. JAMA 2015;314:1356-63 (ALaCaRT)
+Jayne D, et al. JAMA 2017;318:1569-80 (ROLARR)
+Feng Q, et al. Lancet Gastroenterol Hepatol 2022;7:991-1004; JAMA 2025;334:136-48 (REAL)
+Fujita S, et al. Lancet Oncol 2012;13:616-21; Ann Surg 2017;266:201-7 (JCOG0212)
+Swedish Rectal Cancer Trial. N Engl J Med 1997;336:980-7
+Kapiteijn E, et al. N Engl J Med 2001;345:638-46; van Gijn W, et al. Lancet Oncol 2011;12:575-82 (Dutch TME)
+Sebag-Montefiore D, et al. Lancet 2009;373:811-20 (MRC CR07 / NCIC-CTG C016)
+Bujko K, et al. Br J Surg 2006;93:1215-23 (Polish I)
+Ngan SY, et al. J Clin Oncol 2012;30:3827-33 (TROG 01.04)
+Erlandsson J, et al. Lancet Oncol 2017;18:336-46 (Stockholm III)
+Sauer R, et al. N Engl J Med 2004;351:1731-40 (CAO/ARO/AIO-94)
+Bosset JF, et al. N Engl J Med 2006;355:1114-23; Lancet Oncol 2014;15:184-90 (EORTC 22921)
+Gerard JP, et al. J Clin Oncol 2006;24:4620-5 (FFCD 9203)
+Hong YS, et al. Lancet Oncol 2014;15:1245-53 (ADORE)
+Rodel C, et al. Lancet Oncol 2015;16:979-89 (CAO/ARO/AIO-04)
+Fokas E, et al. J Clin Oncol 2019;37:3212-22; JAMA Oncol 2022 (CAO/ARO/AIO-12)
+Bujko K, et al. Ann Oncol 2016;27:834-42; Cisel B, et al. Ann Oncol 2019;30:1298-303 (Polish II)
+Bahadoer RR, et al. Lancet Oncol 2021;22:29-42; Dijkstra EA, et al. Ann Surg 2023;278:e766-72 (RAPIDO)
+Conroy T, et al. Lancet Oncol 2021;22:702-15; Ann Oncol 2024 (PRODIGE 23)
+Jin J, et al. J Clin Oncol 2022;40:1681-92 (STELLAR)
+Schrag D, et al. N Engl J Med 2023;389:322-34 (PROSPECT)
+Habr-Gama A, et al. Ann Surg 2004;240:711-8 (watch-and-wait)
+Rullier E, et al. Lancet 2017;390:469-79; Lancet Gastroenterol Hepatol 2020 (GRECCAR 2)
+Garcia-Aguilar J, et al. J Clin Oncol 2022; Verheij FS, et al. J Clin Oncol 2024;42:500-6 (OPRA)
+Gerard JP, et al. Lancet Gastroenterol Hepatol 2023;8:356-67 (OPERA)
+Bach SP, et al. Lancet Oncol 2026;27:1120-32 (STAR-TREC)
+Cercek A, et al. N Engl J Med 2022;386:2363-76; N Engl J Med 2025;392:2297-308 (dostarlimab, dMMR)
+
+For education only. Not medical advice.
+
+#rectalcancer #surgicaloncology #landmarktrials
+
+TAGS:
+rectal cancer trials, landmark trials rectal cancer, total mesorectal excision, short-course radiotherapy, total neoadjuvant therapy, RAPIDO trial, PRODIGE 23, watch and wait rectal cancer, surgical gastroenterology, NEET SS surgery
