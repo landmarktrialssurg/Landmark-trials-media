@@ -1,0 +1,18 @@
+Biliary cancer trial ABC-02: gemcitabine alone, or add cisplatin? Median survival 11.7 vs 8.1 months 🧪
+
+ABC-02 (phase 3, UK, NEJM 2010) randomised 410 patients with locally advanced or metastatic biliary tract cancer (intrahepatic, perihilar, distal, gallbladder and ampullary) to cisplatin 25 mg/m² + gemcitabine 1000 mg/m² on days 1 and 8 every 3 weeks, or gemcitabine alone, for up to 24 weeks.
+
+📊 Median overall survival 11.7 vs 8.1 months (HR 0.64, p below 0.001)
+📊 Median progression-free survival 8.0 vs 5.0 months
+📊 Adverse events similar overall; more neutropenia with cisplatin, but neutropenic infections similar
+
+💡 Take-home: the first phase 3 standard for advanced biliary cancer. Cisplatin + gemcitabine became the backbone; TOPAZ-1 and KEYNOTE-966 later added immunotherapy.
+
+Send this to a co-resident before rounds 📲
+
+❓ Is 3.6 months a big enough gain? Comment below 👇
+
+Ref: Valle J, et al. N Engl J Med 2010;362:1273–1281.
+For education only. Not medical advice.
+
+#cholangiocarcinoma #biliarycancer #oncology
