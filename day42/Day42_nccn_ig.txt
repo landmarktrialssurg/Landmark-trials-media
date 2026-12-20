@@ -1,0 +1,19 @@
+Biliary cancer guideline: after resection, only one adjuvant drug is NCCN category 1, and it's capecitabine. NCCN 2.2025 in 6 points 📋
+
+NCCN Clinical Practice Guidelines in Oncology: Biliary Tract Cancers, Version 2.2025 (Benson AB, et al. J Natl Compr Canc Netw 2025;23:403–418).
+
+1️⃣ Reading NCCN: category 1 = high-level evidence, uniform consensus; 2A = lower-level evidence, uniform consensus; 2B = consensus.
+2️⃣ Adjuvant chemotherapy: preferred capecitabine (category 1), 1250 mg/m² twice daily, days 1–14, 8 cycles; others: gemcitabine + capecitabine, gemcitabine + cisplatin, 5-FU or gemcitabine alone.
+3️⃣ High-risk resection (R1 margin or positive nodes): systemic therapy preferred, or chemo + chemoradiation, or chemoradiation.
+4️⃣ First-line advanced disease: durvalumab or pembrolizumab + gemcitabine + cisplatin (category 1).
+5️⃣ Test for targets, they drive later lines: FGFR2 fusion (lirafugratinib added, 2A preferred, Nov 2026); NRG1 fusion (zenocutuzumab).
+6️⃣ A living document: updated at least once a year, so check the version before you quote it.
+
+Pairs with today's trial, BILCAP. Send this to a co-resident before rounds 📲
+
+❓ Does your team plan adjuvant capecitabine before discharge? Comment below 👇
+
+Ref: Benson AB, D'Angelica MI, Abrams T, et al. Biliary Tract Cancers, Version 2.2025. J Natl Compr Canc Netw 2025;23:403–418; NCCN updates 2026.
+For education only. Not medical advice.
+
+#cholangiocarcinoma #biliarycancer #NCCNguidelines #surgeryresidents #landmarktrialssurg

@@ -1,0 +1,19 @@
+Resected biliary cancer trial BILCAP: watch and wait, or give capecitabine? Median survival 51.1 vs 36.4 months 💊
+
+BILCAP (phase 3, 44 UK centres, Lancet Oncology 2019) randomised 447 patients after macroscopically complete resection of cholangiocarcinoma or muscle-invasive gallbladder cancer to capecitabine 1250 mg/m² twice daily, days 1–14 every 3 weeks for 8 cycles (about 6 months), started within 16 weeks of surgery, or observation.
+
+📊 Median overall survival (intention to treat) 51.1 vs 36.4 months (HR 0.81, p = 0.097): primary endpoint missed
+📊 Per protocol: 53 vs 36 months (HR 0.75, p = 0.028); adjusted sensitivity analysis HR 0.71
+📊 Median recurrence-free survival 24.4 vs 17.5 months
+📊 Serious adverse events 21% vs 10%; no treatment-related deaths
+
+💡 Take-home: a negative trial that changed practice. Adjuvant capecitabine became the standard; long-term follow-up (JCO 2022) HR 0.84.
+
+Send this to a co-resident before rounds 📲
+
+❓ Should a missed primary endpoint change practice? Comment below 👇
+
+Ref: Primrose JN, et al. Lancet Oncol 2019;20:663–673.
+For education only. Not medical advice.
+
+#cholangiocarcinoma #gallbladdercancer #BILCAPtrial
