@@ -1,0 +1,18 @@
+Advanced biliary cancer trial TOPAZ-1: add immunotherapy to gem-cis? 2-year survival 24.9% vs 10.4% 💉
+
+TOPAZ-1 (global phase 3, double-blind, placebo-controlled, NEJM Evidence 2022) randomised 685 patients with untreated unresectable, metastatic or recurrent biliary tract cancer (intrahepatic, perihilar, distal and gallbladder) to durvalumab or placebo with gemcitabine + cisplatin for up to 8 cycles every 3 weeks, then durvalumab or placebo alone until progression.
+
+📊 Median overall survival 12.8 vs 11.5 months (HR 0.80, p = 0.021)
+📊 Overall survival at 12 months 54.1% vs 48.0%; 18 months 35.1% vs 25.6%; 24 months 24.9% vs 10.4%
+📊 Progression-free survival HR 0.75; no added toxicity over gem-cis; curves separate after about 6 months
+
+💡 Take-home: the first phase 3 win for immunotherapy in biliary cancer, changing first-line therapy 12 years after ABC-02. 4-year survival 11.8% vs 4.3% (JAMA Oncol).
+
+Subscribe for a landmark surgical trial every day.
+
+❓ Median or tail of the curve: which matters more? Tell us in the comments.
+
+Ref: Oh DY, et al. NEJM Evid 2022;1(8):EVIDoa2200015.
+For education only. Not medical advice.
+
+#Shorts #cholangiocarcinoma #biliarycancer

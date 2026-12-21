@@ -1,0 +1,19 @@
+Biliary cancer guideline: send gene sequencing at diagnosis, at any stage, not only when chemo stops working. ASCO Living Guideline 2026 in 6 points 📋
+
+Treatment of advanced biliary tract cancer: ASCO Living Guideline, version 2026.1.0 (Shroff RT, et al. J Clin Oncol, online 14 October 2026), built on 9 first-line RCTs, 5 second-line RCTs and 11 biomarker studies.
+
+1️⃣ Test early: broad tissue DNA and RNA sequencing at diagnosis, at any stage.
+2️⃣ Liquid biopsy: six studies compared plasma with tissue; use plasma generally only when tissue is unavailable.
+3️⃣ First-line (MSS or pMMR): gemcitabine + cisplatin + a checkpoint inhibitor (durvalumab: TOPAZ-1; pembrolizumab: KEYNOTE-966); alternatives if a checkpoint inhibitor is not possible.
+4️⃣ dMMR or MSI-high: first-line pembrolizumab alone is an option.
+5️⃣ Second-line with no target: FOLFOX plus active symptom control, or active symptom control alone; both are recommended options.
+6️⃣ Second-line with a target: eight targets have recommended options: dMMR/MSI-H, IDH1, FGFR2, BRAF V600E, HER2, RET, NTRK1/2/3 and NRG1.
+
+Pairs with today's trial, TOPAZ-1. Send this to a co-resident before rounds 📲
+
+❓ Does your centre send DNA and RNA sequencing at diagnosis? Comment below 👇
+
+Ref: Shroff RT, Kennedy EB, Alarcon Rozas AE, et al. Treatment of advanced biliary tract cancer: ASCO Living Guideline, version 2026.1.0. J Clin Oncol 2026 (online 14 Oct). doi:10.1200/JCO-26-02462.
+For education only. Not medical advice.
+
+#cholangiocarcinoma #biliarycancer #ASCOguidelines #surgeryresidents #landmarktrialssurg
