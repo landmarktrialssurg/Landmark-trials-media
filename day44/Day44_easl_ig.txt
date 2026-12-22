@@ -1,0 +1,19 @@
+Intrahepatic cholangiocarcinoma guideline: before resecting, get a PET scan, not straight from CT to theatre. EASL–ILCA 2023 in 6 points 📋
+
+EASL–ILCA Clinical Practice Guidelines on the management of intrahepatic cholangiocarcinoma (Alvaro D, et al. J Hepatol 2023;79:181–208). Level of evidence 1–5; strong or weak.
+
+1️⃣ Diagnosis: biopsy for a definitive diagnosis (LoE 4, strong); may be skipped if resectable, as the specimen will tell; immunohistochemistry to rule out metastases.
+2️⃣ Staging: MRI over CT within the liver (LoE 2, strong); routine FDG-PET if apparently resectable (LoE 2, strong); EUS-FNA of nodes if a positive result changes the plan.
+3️⃣ Surgery: R0 resection with regional lymphadenectomy, 6 or more nodes; multifocal in one lobe: resection may be considered (LoE 4, weak); R1 likely: consider neoadjuvant chemo (LoE 4, weak).
+4️⃣ After resection: 6 months of capecitabine or S-1 (LoE 2, strong).
+5️⃣ Transplant and local therapy: early-stage in cirrhosis, transplant may be considered, preferably in studies (LoE 4, weak); locally advanced without cirrhosis, transplant only in trials; single tumour under 2 cm: ablation can be considered; unresectable: transarterial therapies in selected patients.
+6️⃣ Systemic therapy: first-line ECOG 0–1 gem-cis + durvalumab (LoE 1, strong), ECOG 2 gemcitabine alone or with S-1; second-line FOLFOX, IDH1 ivosidenib, FGFR2 inhibitor; profile high-risk resected tumours at diagnosis.
+
+Pairs with today's trial, KEYNOTE-966. Send this to a co-resident before rounds 📲
+
+❓ Does every resectable iCCA at your centre get a PET first? Comment below 👇
+
+Ref: Alvaro D, Gores GJ, Walicki J, et al. EASL–ILCA Clinical Practice Guidelines on the management of intrahepatic cholangiocarcinoma. J Hepatol 2023;79:181–208.
+For education only. Not medical advice.
+
+#cholangiocarcinoma #intrahepaticcholangiocarcinoma #EASLguidelines #surgeryresidents #landmarktrialssurg

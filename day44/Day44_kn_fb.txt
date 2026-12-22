@@ -1,0 +1,18 @@
+Advanced biliary cancer trial KEYNOTE-966: add pembrolizumab, and keep gemcitabine going? Median survival 12.7 vs 10.9 months 💉
+
+KEYNOTE-966 (phase 3, double-blind, 175 centres, The Lancet 2023) randomised 1,069 patients with advanced biliary tract cancer to pembrolizumab 200 mg or placebo every 3 weeks (up to 35 cycles) with gemcitabine + cisplatin; cisplatin up to 8 cycles, gemcitabine with no maximum.
+
+📊 Median overall survival 12.7 vs 10.9 months (HR 0.83, 95% CI 0.72–0.95)
+📊 Progression or death: 14% lower risk; response rate: no difference; responses lasted longer (descriptive)
+📊 No new safety signals
+
+💡 Take-home: confirms TOPAZ-1 (685 patients, HR 0.80) in a larger trial and gives a second checkpoint option first-line. Gains are modest: about 2 months. Gem-cis + a checkpoint inhibitor is the standard.
+
+Send this to a co-resident before rounds 📲
+
+❓ Durvalumab or pembrolizumab: which do you use? Comment below 👇
+
+Ref: Kelley RK, et al. Lancet 2023;401:1853–1865.
+For education only. Not medical advice.
+
+#cholangiocarcinoma #biliarycancer #pembrolizumab
