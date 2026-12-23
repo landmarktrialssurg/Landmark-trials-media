@@ -1,0 +1,19 @@
+Biliary cancer guideline: not every mutation on a sequencing report is a target. ESMO ESCAT ranks them, in 6 points 📋
+
+ESMO Scale for Clinical Actionability of molecular Targets (ESCAT): Mateo J, et al. Ann Oncol 2018;29:1895–1902, applied to biliary cancer in the ESMO guideline (Vogel A, et al. Ann Oncol 2023;34:127–140).
+
+1️⃣ Six tiers: I ready for routine use; II investigational; III hypothetical, proven elsewhere; IV preclinical; V combination development; X lack of evidence.
+2️⃣ Inside tier I: I-A randomised trial with a survival gain in this tumour; I-B single-arm trial with meaningful benefit; I-C basket trial with benefit across tumour types.
+3️⃣ Biliary targets: IDH1 I-A; FGFR2 fusion and BRAF V600E I-B; MSI-high, NTRK fusion and HER2 I-C.
+4️⃣ Below tier I: BRCA1/2 or PALB2 tier III-A; PARP inhibitors may be considered if platinum-sensitive (V, B); proven in other tumours means a trial, not routine care.
+5️⃣ How to test: a focused NGS panel, not single-gene tests; at least IDH1, HER2 and BRAF; FGFR2 and NTRK fusions are best found on RNA.
+6️⃣ A moving scale: targets move between tiers as trials report, and the same gene can sit in different tiers in different cancers.
+
+Pairs with today's trial, ClarIDHy. Send this to a co-resident before rounds 📲
+
+❓ Does your centre's report list the ESCAT tier? Comment below 👇
+
+Ref: Mateo J, Chakravarty D, Dienstmann R, et al. Ann Oncol 2018;29:1895–1902 · Vogel A, et al. Ann Oncol 2023;34:127–140.
+For education only. Not medical advice.
+
+#cholangiocarcinoma #precisiononcology #ESMOguidelines #surgeryresidents #landmarktrialssurg

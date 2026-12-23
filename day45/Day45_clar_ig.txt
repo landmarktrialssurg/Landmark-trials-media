@@ -1,0 +1,19 @@
+IDH1-mutant cholangiocarcinoma trial ClarIDHy: after chemo, a pill or placebo? Progression-free survival HR 0.37 💊
+
+ClarIDHy (phase 3, double-blind, placebo-controlled, Lancet Oncology 2020) randomised 185 patients 2:1 with IDH1-mutant cholangiocarcinoma after 1–2 prior lines to ivosidenib 500 mg once daily (124) or placebo (61); crossover allowed at progression. IDH1 mutations are mostly intrahepatic; ivosidenib is an oral IDH1 inhibitor.
+
+📊 Median progression-free survival 2.7 vs 1.4 months (HR 0.37, p below 0.0001)
+📊 Progression-free at 6 months 32% vs 0%; disease control 53% vs 28%
+📊 Median overall survival 10.3 vs 7.5 months (HR 0.79, not significant); 70% of placebo patients crossed over; crossover-adjusted placebo 5.1 months (HR 0.49)
+📊 Well tolerated; quality of life preserved
+
+💡 Take-home: the first phase 3 trial of a targeted pill in cholangiocarcinoma. Find it, target it: test every patient for IDH1.
+
+Send this to a co-resident before rounds 📲
+
+❓ Should crossover-adjusted survival count? Comment below 👇
+
+Ref: Abou-Alfa GK, et al. Lancet Oncol 2020;21:796–807 · Zhu AX, et al. JAMA Oncol 2021;7:1669–1677.
+For education only. Not medical advice.
+
+#cholangiocarcinoma #IDH1 #precisiononcology #surgeryresidents #landmarktrialssurg
