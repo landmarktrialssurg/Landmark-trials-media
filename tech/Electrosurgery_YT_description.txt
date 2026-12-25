@@ -1,0 +1,30 @@
+How does a surgeon cut with electricity, and who made it possible? Technologies in Surgery, episode 1: electrosurgery, from hot irons to the modern generator.
+
+00:00 Cutting with electricity
+00:21 1. Before electricity: cautery and d'Arsonval (1891)
+01:12 2. Bovie and Cushing: Boston, 1 October 1926
+02:00 3. How it works: monopolar, cut vs coag, bipolar
+03:04 4. From Bovie to today: isolated generators, vessel sealing
+03:40 5. Do no harm: pad burns, laparoscopic stray current, smoke and fire, implanted devices
+04:16 Myth: "the cautery"
+
+Key points
+• 1891: d'Arsonval showed that current above about 10 kHz passes through the body without muscle spasm and heats tissue.
+• 1926: William T. Bovie's generator (spark gap to coagulate, vacuum tube to cut) let Harvey Cushing remove a vascular tumour he had abandoned.
+• Heat comes from current density: a tiny active tip heats, a large return pad stays cool.
+• Cut = continuous low-voltage wave; coag = interrupted higher-voltage wave; blend = a mix.
+• Bipolar: current flows only between the forceps jaws.
+• 1968: isolated generators reduced burns at alternate sites.
+• Electrocautery (a heated wire) is not electrosurgery (the patient is part of the circuit).
+
+References
+Bovie WT, Cushing H. Electrosurgery as an aid to the removal of intracranial tumors, with a preliminary note on a new surgical-current generator. Surg Gynecol Obstet 1928;47:751–84.
+Yale Medical Library, Historical Library: Electrosurgery in the operating room (1 October 1926, Peter Bent Brigham Hospital).
+Carter PL. The life and legacy of William T. Bovie. Am J Surg 2013;205:488–91.
+
+Images: Harvey Cushing, portrait by Edmund C. Tarbell (1908), public domain, via Wikimedia Commons. All other graphics are original animations.
+For education only. Not medical advice.
+
+Subscribe for more on the technologies behind modern surgery.
+
+#surgery #surgicalhistory #electrosurgery
