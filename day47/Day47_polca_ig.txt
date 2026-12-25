@@ -1,0 +1,19 @@
+Locally advanced gallbladder cancer: add radiation before surgery? Median survival 21.8 vs 10.1 months 🎯
+
+POLCAGB (Tata Memorial Centre, Mumbai; phase 3, randomised, 124 patients; interim analysis at ASCO 2025): T3–T4 gallbladder cancer not suitable for upfront surgery (liver infiltration under 5 cm, N1 nodes, limited vascular involvement, or abutment of the duct, duodenum or colon). Chemoradiotherapy (55–57 Gy with gemcitabine, then 2 cycles of chemo) vs chemotherapy alone (4 cycles of gemcitabine + platinum); both arms then reassessed for surgery.
+
+📊 Median overall survival 21.8 vs 10.1 months (HR 0.56, p = 0.006)
+📊 Explored surgically 65% vs 45.3%; R0 resection 51.6% vs 29.7%
+📊 Event-free survival HR 0.58; 5-year survival 27% vs 18%
+📊 Major complications 28% vs 18% (not significant)
+
+💡 Take-home: an Indian trial for a cancer common in India. Radiation first may get more patients to an R0 resection. But it planned 314 patients and stopped at 124, and these are interim results: the full paper is awaited.
+
+Send this to a co-resident before rounds 📲
+
+❓ Would you add radiation before surgery? Comment below 👇
+
+Ref: Engineer R, et al. POLCAGB (NCT02867865). ASCO Annual Meeting 2025, interim analysis.
+For education only. Not medical advice.
+
+#gallbladdercancer #surgicaloncology #HPBsurgery #surgeryresidents #landmarktrialssurg
