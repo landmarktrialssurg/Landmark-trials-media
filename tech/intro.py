@@ -6,10 +6,11 @@ from PIL import Image, ImageDraw, ImageFilter
 W, H, FPS = 1920, 1080, 30
 NAVY = (24, 32, 46); CREAM = (250, 246, 236); YEL = (250, 205, 60); RED = (196, 72, 60); TEAL = (90, 170, 160); GOLDW = (255, 236, 180)
 LINES = [(0.25, "Jet fighters."), (1.45, "Submarines."), (2.65, "Space stations."), (3.85, "Factory floors."), (5.05, "Lucky accidents."),
-         (6.45, "Many of the tools in your operating theatre were never meant for surgery."), (10.65, "This is Technologies in Surgery.")]
+         (6.45, "Many of the tools in your operating theatre were never meant for surgery."), (10.65, "This is Technologies in Surgery."), (12.85, "Subscribe to know more.")]
 ICONS = [("AEROSPACE", "jet"), ("MILITARY", "sub"), ("SPACE", "rocket"), ("INDUSTRY", "gear"), ("ACCIDENTAL DISCOVERY", "bulb")]
 SLAM = 10.55
-DUR = SLAM + 2.95
+SUB = SLAM + 2.25
+DUR = SLAM + 4.9
 def clamp(x): return max(0.0, min(1.0, x))
 def ease(x): x = clamp(x); return 1 - (1 - x) ** 3
 def eio(x): x = clamp(x); return x * x * (3 - 2 * x)
@@ -99,9 +100,34 @@ def frame(t):
         T = T.resize((int(W * s), int(300 * s)), Image.BICUBIC)
         img.alpha_composite(T, (int(W / 2 - T.width / 2), int(770 - T.height / 2 + 40)))
         d = ImageDraw.Draw(img)
-        sk = ease((tk - 0.6) / 0.6)
+        sk = ease((tk - 0.6) / 0.6) * (1 - ease((t - SUB) / 0.3))
         if sk > 0:
             d.text((W / 2, 1010), "Borrowed from war, space, industry and chance.  Adapted to save lives.", font=sans(32, "Medium"), fill=mixc(NAVY, TEAL, sk), anchor="ma")
+    # subscribe button
+    bk = eback((t - SUB - 0.15) / 0.45)
+    if bk > 0:
+        clicked = t > SUB + 1.25
+        bw, bh = 520 * bk, 104 * bk; cx, cy = W / 2 - 40, 1000
+        col = (110, 116, 128) if clicked else (215, 40, 40)
+        press = 0.94 if SUB + 1.15 < t < SUB + 1.35 else 1.0
+        bw *= press; bh *= press
+        d.rounded_rectangle([cx - bw / 2, cy - bh / 2, cx + bw / 2, cy + bh / 2], int(bh / 2), fill=col)
+        if bk > 0.6:
+            d.text((cx, cy), "SUBSCRIBED" if clicked else "SUBSCRIBE", font=sans(int(48 * press), "Bold"), fill=CREAM, anchor="mm")
+        # bell
+        bx, by = cx + 330, cy; sw = math.sin((t - SUB - 1.3) * 25) * 0.35 * clamp(1 - (t - SUB - 1.3) / 0.8) if clicked else 0
+        if bk > 0.6:
+            def R(x, y):
+                c, si = math.cos(sw), math.sin(sw); return (bx + x * c - (y + 30) * si, by - 30 + x * si + (y + 30) * c)
+            d.polygon([R(-30, 25), R(-24, -15), R(-12, -32), R(12, -32), R(24, -15), R(30, 25)], fill=YEL if clicked else CREAM)
+            d.ellipse([bx - 8, by + 26, bx + 8, by + 42], fill=YEL if clicked else CREAM)
+        # cursor
+        ck = ease((t - SUB - 0.5) / 0.6)
+        if ck > 0 and t < SUB + 2.2:
+            px = W / 2 + 420 - 300 * ck; py = 1120 - 100 * ck
+            d.polygon([(px, py), (px, py + 50), (px + 13, py + 38), (px + 24, py + 60), (px + 33, py + 55), (px + 22, py + 34), (px + 40, py + 34)], fill=CREAM, outline=NAVY)
+            if SUB + 1.15 < t < SUB + 1.6:
+                r = 20 + 60 * (t - SUB - 1.15) / 0.45; d.ellipse([px - r, py - r, px + r, py + r], outline=CREAM, width=3)
     # flash at slam
     fl = clamp(1 - abs(t - (SLAM + 0.05)) / 0.12)
     if fl > 0:
@@ -145,6 +171,7 @@ def sfx():
     burst = 0.25 * rng.standard_normal(m) * np.exp(-tt * 14)
     chord = sum(0.07 * np.sin(2 * np.pi * fr * tt) * np.exp(-tt * 1.1) for fr in (261.6, 329.6, 392.0, 523.3))
     out[i0:i0 + m] += (boom + burst + chord)[:n - i0]
+    tick(SUB + 1.2, 1800, 0.3); tick(SUB + 1.3, 2400, 0.2)
     # low pad under everything
     out += 0.035 * np.sin(2 * np.pi * 55 * t) * np.clip(t / 1.5, 0, 1) * np.clip((SLAM - t) / 0.3, 0, 1)
     return out.astype(np.float32)
