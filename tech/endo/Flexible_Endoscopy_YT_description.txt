@@ -1,0 +1,39 @@
+TITLE: The Doctor Who Swallowed His Own Invention: How Endoscopes Learned to Bend | Technologies in Surgery Ep 2
+
+How did doctors learn to look inside the living body without cutting it open? Technologies in Surgery, episode 2: flexible endoscopy, from Bozzini's candle in 1806 to the camera chips, ESD and POEM of today.
+
+00:00 A camera inside the body
+00:21 Series intro: Technologies in Surgery
+00:37 1. Candlelight: Bozzini's Lichtleiter (1806) and Désormeaux (1853)
+01:08 2. The straight tube: Kussmaul's sword swallower (1868), Schindler and Wolf (1932)
+01:57 3. Light that bends: fibre optics, Hopkins and Kapany (1954), Hirschowitz (1957)
+03:08 4. How it works: light guides, lens and chip, working channel, steering wheels, video endoscopy
+03:54 5. From looking to operating: ESD, EUS, capsule endoscopy, POEM
+
+Key points
+• 1806: Philipp Bozzini's Lichtleiter used a candle and mirrors to look into body openings.
+• 1853: Antonin Désormeaux named the endoscope.
+• 1868: Adolf Kussmaul passed a rigid tube into a sword swallower's stomach, but could see almost nothing.
+• 1932: Rudolf Schindler and Georg Wolf built the semi-flexible gastroscope; Schindler founded the forerunner of the ASGE.
+• Glass fibres carry light by total internal reflection; a coherent bundle carries a picture, one dot per fibre.
+• February 1957: Basil Hirschowitz passed his fibrescope down his own throat; in May he read a telephone directory through it.
+• October 1960: the first production fibrescope (ACMI).
+• Early 1980s: a camera chip at the tip replaced the image fibres.
+• Today: endoscopic submucosal dissection, endoscopic ultrasound, capsule endoscopy (2000) and per-oral endoscopic myotomy (2010).
+
+References
+Hirschowitz BI, Curtiss LE, Peters CW, Pollard HM. Demonstration of a new gastroscope, the "fiberscope". Gastroenterology 1958;35:50–53.
+Curtiss LE, Hirschowitz BI, Peters CW. A long fiberscope for internal medical examinations. J Opt Soc Am 1957;47:117.
+Hopkins HH, Kapany NS. A flexible fibrescope, using static scanning. Nature 1954;173:39–41.
+Iddan G, Meron G, Glukhovsky A, Swain P. Wireless capsule endoscopy. Nature 2000;405:417.
+Inoue H, et al. Peroral endoscopic myotomy (POEM) for esophageal achalasia. Endoscopy 2010;42:265–271.
+Kaunitz JD. The fruits of fiber: the invention of the flexible fiberoptic gastroscope. Dig Dis Sci 2014.
+
+All graphics are original illustrations and animations. No public-domain photographs were used.
+For education only. Not medical advice.
+
+Subscribe for more on the technologies behind modern surgery.
+
+#surgery #endoscopy #surgicalhistory
+
+TAGS: flexible endoscopy, history of endoscopy, endoscope invention, Basil Hirschowitz, fiberoptic gastroscope, Bozzini Lichtleiter, Kussmaul sword swallower, Rudolf Schindler gastroscope, gastroscopy, how an endoscope works, video endoscopy, ESD, POEM, capsule endoscopy, Technologies in Surgery
