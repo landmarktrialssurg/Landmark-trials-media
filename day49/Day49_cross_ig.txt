@@ -1,0 +1,20 @@
+Resectable oesophageal cancer: straight to surgery, or chemoradiation first? CROSS doubled survival: 49.4 vs 24 months ⏱️
+
+CROSS (NEJM 2012; phase 3 RCT, 8 Dutch centres, 2004–2008): 368 patients with resectable cancer of the oesophagus or oesophagogastric junction (cT1N1M0 or cT2–3N0–1M0; 75% adenocarcinoma) were randomised and 366 analysed. 178 had weekly carboplatin (AUC 2) and paclitaxel (50 mg/m²) for 5 weeks with 41.4 Gy in 23 fractions, then surgery; 188 had surgery alone.
+
+📊 Pathological complete response 29% (squamous 49%, adenocarcinoma 23%)
+📊 R0 resection 92% vs 69% (P<0.001); node-positive 31% vs 75%
+📊 Median overall survival 49.4 vs 24.0 months (HR 0.657, 95% CI 0.495–0.871; P=0.003)
+📊 In-hospital mortality 4% in both arms
+📊 Long term (Lancet Oncol 2015, median follow-up 84 months): squamous 81.6 vs 21.1 months; adenocarcinoma 43.2 vs 27.1 months
+
+💡 Take-home: chemoradiation before oesophagectomy doubled survival without adding operative deaths, with the biggest gain in squamous cell carcinoma. It became a standard of care.
+
+Send this to a co-resident before rounds 📲
+
+❓ CROSS or perioperative chemotherapy for your junctional adenocarcinoma? Comment below 👇
+
+Ref: van Hagen P, et al. Preoperative chemoradiotherapy for esophageal or junctional cancer. N Engl J Med 2012;366:2074–2084. Long-term results: Shapiro J, et al. Lancet Oncol 2015;16:1090–1098.
+For education only. Not medical advice.
+
+#esophagealcancer #surgicaloncology #uppergisurgery #surgeryresidents #landmarktrialssurg

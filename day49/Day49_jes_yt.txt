@@ -1,0 +1,20 @@
+Oesophageal cancer guideline: Japan's default before oesophagectomy is DCF chemotherapy, not CROSS. JES 2022 in 5 points 📋
+
+Esophageal cancer practice guidelines 2022, edited by the Japan Esophageal Society (Esophagus 2023, parts 1 and 2). Built mainly on evidence in squamous cell carcinoma, with a vote on every clinical question.
+
+1️⃣ Early cancer, depth decides: cT1a in the epithelium or lamina propria (EP/LPM), endoscopic resection; pT1a-MM or pT1b-SM after resection, consider additional surgery or chemoradiation (evidence C, 89.3% agreement).
+2️⃣ cStage I (cT1bN0): oesophagectomy, weakly recommended; definitive chemoradiation for patients who want to keep the oesophagus, with salvage if needed (evidence C, 92.3%).
+3️⃣ cStage II/III: primary surgery rather than definitive chemoradiation (weak, evidence C, 100%); before surgery, DCF (docetaxel, cisplatin, 5-FU), strongly recommended (evidence A, 84%), based on JCOG1109; CF or CF with radiotherapy remain options for some, such as older patients.
+4️⃣ Adjuvant nivolumab: strongly recommended when tumour is left after preoperative chemoradiation and surgery, regardless of histology or PD-L1 (evidence A, 81%); no evidence to recommend it after preoperative chemotherapy (evidence D, 92%).
+5️⃣ After definitive chemoradiation: salvage surgery, weakly recommended for residual or recurrent disease (evidence C, 96.4%); after a complete response, endoscopy at 1 month, every 2–3 months for a year, then every 4–6 months, with CT.
+
+Pairs with today's CROSS trial. Tomorrow: CheckMate 577 🔜
+
+Subscribe for a landmark surgical trial every day.
+
+❓ DCF or CROSS for squamous cell carcinoma in your unit? Tell us in the comments.
+
+Ref: Kitagawa Y, Ishihara R, Ishikawa H, et al. Esophageal cancer practice guidelines 2022 edited by the Japan Esophageal Society: part 1. Esophagus 2023;20:343–372; part 2. Esophagus 2023;20:373–389.
+For education only. Not medical advice.
+
+#Shorts #esophagealcancer #oesophagectomy
