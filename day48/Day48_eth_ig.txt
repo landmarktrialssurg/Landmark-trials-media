@@ -1,0 +1,19 @@
+Incidental gallbladder cancer on histology: when do you go back in? At 4 to 8 weeks, median survival was 40.4 months ⏱️
+
+Ethun et al. (JAMA Surgery 2017; US Extrahepatic Biliary Malignancy Consortium, 10 academic centres, 2000–2014; retrospective cohort): of 449 patients with gallbladder cancer, 207 were found incidentally after cholecystectomy and re-operated (46% of all cases were incidental). They were grouped by the time from cholecystectomy to re-operation.
+
+📊 Under 4 weeks: 25 patients · 4 to 8 weeks: 91 · over 8 weeks: 91
+📊 Median overall survival 17.4 vs 40.4 vs 22.4 months (log-rank p = 0.03)
+📊 Residual disease at re-operation, R2 resection, advanced T stage and node-positive disease also predicted worse survival
+📊 Timing still mattered on multivariable analysis
+
+💡 Take-home: a retrospective cohort, not randomised, and patients were not assigned their timing. Still, it gives a practical window: re-operate at 4 to 8 weeks.
+
+Send this to a co-resident before rounds 📲
+
+❓ How long do your patients wait for re-resection? Comment below 👇
+
+Ref: Ethun CG, et al. Association of optimal time interval to re-resection for incidental gallbladder cancer with overall survival. JAMA Surg 2017;152:143–149.
+For education only. Not medical advice.
+
+#gallbladdercancer #surgicaloncology #HPBsurgery #surgeryresidents #landmarktrialssurg
