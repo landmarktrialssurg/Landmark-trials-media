@@ -1,0 +1,19 @@
+Oesophageal cancer, tumour left after CROSS? One year of nivolumab doubled disease-free survival: 22.4 vs 11 months 💉
+
+CheckMate 577 (NEJM 2021; phase 3, double-blind, placebo-controlled): 794 adults with stage II–III oesophageal or oesophagogastric junction cancer, given neoadjuvant chemoradiation and an R0 resection, with residual pathological disease (ypT+ or ypN+); 71% adenocarcinoma. Randomised 2:1 to nivolumab (240 mg every 2 weeks for 16 weeks, then 480 mg every 4 weeks, up to 1 year; n=532) or placebo (n=262).
+
+📊 Median disease-free survival 22.4 vs 11.0 months (HR 0.69, 96.4% CI 0.56–0.86; P below 0.001)
+📊 Squamous cell carcinoma: 29.7 vs 11.0 months (HR 0.61); adenocarcinoma: 19.4 vs 11.1 months (HR 0.75)
+📊 Grade 3–4 treatment-related adverse events 13% vs 6%
+📊 Final analysis (ASCO 2025, minimum 5 years): median overall survival 51.7 vs 35.3 months (HR 0.85, 95.87% CI 0.70–1.04; not statistically significant); disease-free survival still doubled, 21.8 vs 10.8 months (HR 0.76); PD-L1 CPS 1 or more, OS HR 0.79
+
+💡 Take-home: after CROSS and surgery with residual tumour, one year of adjuvant nivolumab doubles disease-free survival. Overall survival was longer, but the difference was not statistically significant.
+
+Subscribe for a landmark surgical trial every day.
+
+❓ Do you give adjuvant nivolumab for residual disease after CROSS? Tell us in the comments.
+
+Ref: Kelly RJ, Ajani JA, Kuzdzal J, et al. Adjuvant nivolumab in resected esophageal or gastroesophageal junction cancer. N Engl J Med 2021;384:1191–1203. Final OS: Kelly RJ, et al. J Clin Oncol 2025;43(16 suppl):4000.
+For education only. Not medical advice.
+
+#Shorts #esophagealcancer #immunotherapy
