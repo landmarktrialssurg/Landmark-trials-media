@@ -2,6 +2,7 @@
 import os, subprocess, numpy as np, soundfile as sf
 
 FIX = {
+    'dᵻfjˈuːz': "dᵻfjˈuːs",                 # diffuse
     "dɪstˈæl": "dˈɪstəl",                            # distal (DIS-tul)
     "kˈæpɑːks": "kˈeɪpɑːks",                        # CAPOX
     "dˈoʊstæksəl": "dˌoʊsᵻtˈæksəl",                 # docetaxel
