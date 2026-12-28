@@ -66,7 +66,7 @@ def antethoracic_diagram(w=920, h=560):
     return topil(s, w, h)
 
 slides = []
-slides.append(C.cover(NAME, "1857–1934", "The surgeon behind the Y", photo=PHOTO, total=TOTAL, short=SHORT, tag=TAG))
+slides.append(C.cover(NAME, "1857–1934", "The surgeon behind the Y", photo=PHOTO, crop=(230, 250, 1050, 1300), total=TOTAL, short=SHORT, tag=TAG))
 im, d, y = content(2, "WHO HE WAS", "A country boy who led Swiss surgery")
 bullets(d, 80, y, ["Born in Mont-la-Ville, Switzerland, in 1857", "Trained in Bern under Theodor Kocher", "Chief surgeon in Lausanne from 1887",
                    "First holder of the chair of surgery, University of Lausanne"], sans(38), MW)
@@ -95,7 +95,7 @@ y = bullets(d, 80, y, ["Roux-en-Y after gastrectomy, oesophagectomy, Whipple and
 d.line([80, y, W - 80, y], fill=RULE, width=3)
 d.text((80, y + 40), "Follow for a story every day", font=ital(44), fill=SAGE)
 slides.append(im)
-slides.append(C.photo_slide(NAME, SHORT, PHOTO, 7, TOTAL, "César Roux, Lausanne", CREDIT, tag=TAG, box_h=820))
+slides.append(C.photo_slide(NAME, SHORT, f"{OUT}/roux7.jpg", 7, TOTAL, "César Roux, surgeon of Lausanne", CREDIT, tag=TAG, box_h=820))
 
 for i, s in enumerate(slides, 1): s.save(f"{OUT}/CR_{i}.jpg", quality=92)
 sheet = Image.new("RGB", (360 * 7, 450), "white")
