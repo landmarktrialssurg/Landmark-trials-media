@@ -1,0 +1,22 @@
+Squamous oesophageal cancer before surgery: two drugs, three drugs, or chemoradiation? One trial tested all three 🧪
+
+JCOG1109 NExT (Lancet 2024; phase 3, 44 Japanese centres, 2012–2018): 601 patients with clinical stage IB–III (non-T4, UICC 7th) thoracic oesophageal squamous cell carcinoma, randomised 1:1:1 before oesophagectomy with regional lymph node dissection:
+• CF (n=199): cisplatin 80 mg/m² day 1 + 5-FU 800 mg/m² days 1–5, every 3 weeks × 2 (the Japanese standard)
+• DCF (n=202): docetaxel 70 mg/m² + cisplatin 70 mg/m² day 1 + 5-FU 750 mg/m² days 1–5, every 3 weeks × 3
+• CF + RT (n=200): cisplatin 75 mg/m² day 1 + 5-FU 1000 mg/m² days 1–4, every 4 weeks × 2, with 41.4 Gy in 23 fractions
+
+📊 Pathological complete response: CF 2.2%, DCF 18.6%, CF + RT 36.7%
+📊 3-year overall survival (primary end point; median follow-up 50.7 months): CF 62.6%, DCF 72.1% (HR 0.68, 95% CI 0.50–0.92; P=0.006), CF + RT 68.3% (HR 0.84, 95% CI 0.63–1.12; P=0.12)
+📊 3-year progression-free survival: CF 47.7%, DCF 61.8% (HR 0.67), CF + RT 58.5% (HR 0.77, 95% CI 0.59–1.01)
+📊 Grade 3–4 neutropenia: CF 23%, DCF 85%, CF + RT 45%; febrile neutropenia 1%, 16%, 5%
+
+💡 Take-home: three drugs before surgery beat two for locally advanced squamous cancer. Radiation cleared more tumour but did not significantly improve survival. DCF is now the standard in Japan.
+
+Subscribe for a landmark surgical trial every day.
+
+❓ CROSS, DCF or FLOT before oesophagectomy in your unit? Tell us in the comments.
+
+Ref: Kato K, Machida R, Ito Y, et al. Doublet chemotherapy, triplet chemotherapy, or doublet chemotherapy combined with radiotherapy as neoadjuvant treatment for locally advanced oesophageal cancer (JCOG1109 NExT): a randomised, controlled, open-label, phase 3 trial. Lancet 2024;404:55–66.
+For education only. Not medical advice.
+
+#Shorts #esophagealcancer #neoadjuvant

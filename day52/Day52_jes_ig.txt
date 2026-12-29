@@ -1,0 +1,20 @@
+The Japan Esophageal Society now counts lymph nodes instead of grouping them by station. Sounds new? TNM has done it for years 📋
+
+Japanese Classification of Esophageal Cancer, 12th edition (Japan Esophageal Society, 2022; English edition in Esophagus 2024, Parts I and II), published 7 years after the 11th edition.
+
+1️⃣ N by number, as in TNM: N1 1–2, N2 3–6, N3 7 or more regional nodes. Station groups by tumour location are dropped; thoracic cancers share one set of regional nodes.
+2️⃣ Supraclavicular nodes are no longer regional: they are M1a (outside the region, but dissection may help). M1b covers other distant nodes (including 106pre, 106tbR and 112aoP) and organ metastases.
+3️⃣ Depth: T1a = EP, LPM, MM; T1b = SM1, SM2, SM3 (thirds of the submucosa). On endoscopic squamous specimens, SM1 is 200 µm or less below the muscularis mucosae (adenocarcinoma: SM2 beyond 500 µm).
+4️⃣ Clinical and pathological stage are now separate, because preoperative therapy is standard. cT3 is split into cT3r (resectable) and cT3br (borderline resectable); cT4 subclasses are dropped from clinical staging; CT size cut-offs guide cN, with PET as reference.
+5️⃣ Dissection for thoracic cancer: D2 = two-field, D3 = D2 + cervical (three-field). Junction cancer criteria were set jointly with the Japanese Gastric Cancer Association.
+
+Pairs with today's JCOG1109 trial. Tomorrow: ESOPEC 🔜
+
+Save this for your next tumour board 📌
+
+❓ Do you stage your oesophageal cancers with the Japanese classification, TNM, or both? Comment below 👇
+
+Ref: Mine S, Tanaka K, Kawachi H, et al. Japanese Classification of Esophageal Cancer, 12th Edition: Part I. Esophagus 2024;21:179–215. Doki Y, Tanaka K, Kawachi H, et al. Japanese Classification of Esophageal Cancer, 12th Edition: Part II. Esophagus 2024.
+For education only. Not medical advice.
+
+#esophagealcancer #cancerstaging #surgicaloncology #surgeryresidents #landmarktrialssurg
