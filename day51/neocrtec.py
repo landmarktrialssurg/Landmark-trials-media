@@ -26,13 +26,20 @@ def s_hook(d, t, sc, bg):
             popcard(d, [cx - hw, cy - hh, cx + hw, cy + hh], on=on and M.at(sc, 2, .3, .6, t) > .5)
             d.text((cx, cy - 34), a, font=sans(40, "Bold"), fill=INK, anchor="mm")
             d.text((cx, cy + 30), b, font=serif(52), fill=INK, anchor="mm")
+    tx, ty = -40 + GEO(CM)[0] + 36, 330 + GEO(CM)[1]; jx = 420; x1 = 556
+    k0 = M.at(sc, 1, .35, 0, t)
+    if k0 > 0:
+        d.line([tx, ty, tx + (jx - tx) * k0, ty], fill=FG, width=5)
+        d.ellipse([tx - 7, ty - 7, tx + 7, ty + 7], fill=FG)
     for i, yy in enumerate((580, 930)):
-        k = M.at(sc, i + 1, .5, .2, t)
+        k = M.at(sc, i + 1, .5, .3, t)
         if k > 0:
-            x0, y0 = 400, 330 + GEO(CM)[1]; x1 = 545
-            xm = x0 + (x1 - x0) * k; ym = y0 + (yy - y0) * k
-            d.line([x0, y0, xm, ym], fill=FG, width=4)
-            if k > .95: d.polygon([(x1, yy), (x1 - 18, yy - 10), (x1 - 18, yy + 10)], fill=FG)
+            xm = jx + (x1 - jx) * k; ym = ty + (yy - ty) * k
+            d.line([jx, ty, xm, ym], fill=FG, width=5)
+            if k > .95:
+                a = math.atan2(yy - ty, x1 - jx); L, Wd = 24, 12
+                bx, by = x1 - L * math.cos(a), yy - L * math.sin(a)
+                d.polygon([(x1, yy), (bx - Wd * math.sin(a), by + Wd * math.cos(a)), (bx + Wd * math.sin(a), by - Wd * math.cos(a))], fill=FG)
 
 def s_card(d, t, sc, bg):
     k = eback(ease(t / .5))
