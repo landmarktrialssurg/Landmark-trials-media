@@ -1,0 +1,21 @@
+Squamous oesophageal cancer with nodes: straight to surgery? Chemoradiation first added almost 3 years of median survival 📈
+
+NEOCRTEC5010 (J Clin Oncol 2018; phase 3, 8 centres in China): 451 adults aged 18–70 with potentially resectable thoracic oesophageal squamous cell carcinoma, cT1–4 N1 M0 or cT4 N0 M0, Karnofsky 90 or more. Randomised to chemoradiation then surgery (n=224) or surgery alone (n=227). Chemoradiation: vinorelbine 25 mg/m² days 1 and 8 plus cisplatin 75 mg/m² day 1, every 3 weeks for 2 cycles, with 40 Gy in 20 fractions; then McKeown or Ivor Lewis oesophagectomy with two-field lymphadenectomy.
+
+📊 Pathological complete response 43.2% (80 of 185 operated); 82.6% of the chemoradiation group reached surgery
+📊 R0 resection 98.4% vs 91.2% (P=0.002)
+📊 Median overall survival 100.1 vs 66.5 months (HR 0.71, 95% CI 0.53–0.96; P=0.025)
+📊 Median disease-free survival 100.1 vs 41.7 months (HR 0.58, 95% CI 0.43–0.78; P<0.001)
+📊 Postoperative arrhythmia 13.0% vs 4.0%; treatment-related deaths 2.2% vs 0.4% (P=0.212); grade 3–4 leukopenia 48.9%, neutropenia 45.7%
+📊 Long-term (JAMA Surg 2021, median follow-up 53.5 months): 5-year overall survival 59.9% vs 49.1% (HR 0.74, 95% CI 0.57–0.97; P=0.03)
+
+💡 Take-home: for locally advanced oesophageal squamous cell carcinoma, chemoradiation before surgery added almost 3 years of median survival, and the benefit lasted at 5 years.
+
+Send this to a co-resident before rounds 📲
+
+❓ Chemoradiation or chemotherapy before oesophagectomy for squamous cancer in your unit? Comment below 👇
+
+Ref: Yang H, Liu H, Chen Y, et al. Neoadjuvant chemoradiotherapy followed by surgery versus surgery alone for locally advanced squamous cell carcinoma of the esophagus (NEOCRTEC5010). J Clin Oncol 2018;36:2796–2803. Long-term: Yang H, et al. JAMA Surg 2021;156:721–729.
+For education only. Not medical advice.
+
+#esophagealcancer #chemoradiation #surgicaloncology
