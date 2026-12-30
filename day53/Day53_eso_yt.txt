@@ -1,0 +1,23 @@
+Oesophageal adenocarcinoma before surgery: FLOT or CROSS? The head-to-head gave FLOT 29 more months of median survival ⏱️
+
+ESOPEC (N Engl J Med 2025; phase 3, open-label, 25 German centres, 2016–2020): 438 patients with resectable oesophageal adenocarcinoma (cT1 N+ or cT2–4a, any N, M0) randomised to:
+• FLOT (n=221): 4 cycles before and 4 after surgery, every 2 weeks (5-FU 2600, leucovorin 200, oxaliplatin 85, docetaxel 50 mg/m²)
+• CROSS (n=217): carboplatin AUC 2 + paclitaxel 50 mg/m² weekly × 5 with 41.4 Gy in 23 fractions, then surgery
+
+📊 Surgery: 191 vs 180; R0: 180 vs 171
+📊 Pathological complete response: 19.3% vs 13.5% (of 359 patients assessed)
+📊 3-year overall survival (primary end point; median follow-up 55 months): 57.4% vs 50.7% (HR 0.70, 95% CI 0.53–0.92; P=0.01)
+📊 Median overall survival: 66 vs 37 months; 5-year: 50.6% vs 38.7%
+📊 3-year progression-free survival: 51.6% vs 35.0% (HR 0.66)
+📊 90-day postoperative mortality: 3.1% vs 5.6%; grade 3 or worse adverse events: 58% vs 50%
+
+💡 Take-home: for resectable oesophageal adenocarcinoma, perioperative FLOT beat CROSS, without more surgical deaths. Squamous cell carcinoma was not studied.
+
+Subscribe for a landmark surgical trial every day.
+
+❓ Has your unit switched from CROSS to FLOT for adenocarcinoma? Tell us in the comments.
+
+Ref: Hoeppner J, Brunner T, Schmoor C, et al. Perioperative chemotherapy or preoperative chemoradiotherapy in esophageal cancer. N Engl J Med 2025;392:323–335.
+For education only. Not medical advice.
+
+#Shorts #esophagealcancer #FLOT
