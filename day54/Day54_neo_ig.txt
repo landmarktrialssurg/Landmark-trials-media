@@ -1,0 +1,25 @@
+Oesophageal adenocarcinoma before surgery: perioperative chemo or CROSS? Ireland's head-to-head found no survival difference ⚖️
+
+Neo-AEGIS (Lancet Gastroenterol Hepatol 2023; open-label phase 3, 24 centres in Ireland, UK, Denmark, France and Sweden, 2013–2020): 377 patients with cT2–3, N0–3, M0 adenocarcinoma of the oesophagus or junction randomised; 362 analysed:
+• Perioperative chemotherapy (n=184): modified MAGIC, 3 cycles before and 3 after surgery; FLOT allowed from 2018 (given to only 15%)
+• CROSS (n=178): carboplatin + paclitaxel weekly × 5 with 41.4 Gy, then surgery
+
+📊 Reached surgery: 88% vs 94%
+📊 Pathological complete response: 4% vs 12%; major response 12% vs 38%
+📊 R0: 82% vs 96%; ypN0: 44% vs 60%
+📊 3-year overall survival (primary end point): 55% vs 57% (HR 1.03, 95% CI 0.77–1.38; P=0.82)
+📊 Median overall survival: 48.0 vs 49.2 months; median DFS 32.4 vs 24.0 months (P=0.41)
+📊 90-day mortality: 3% vs 2%; anastomotic leak: 11% vs 11%; grade 3–4 neutropenia: 27% vs 6%; ARDS: 1% vs 4%
+
+⚠️ Closed early (futility analysis and COVID) at 70% of the 540 planned; non-inferiority was not shown; only 41% completed all perioperative chemotherapy vs 87% for CROSS.
+
+💡 Take-home: CROSS gave better pathology but not longer survival. With mostly MAGIC-type chemo, Neo-AEGIS supports equipoise; ESOPEC tested FLOT directly.
+
+Send this to a co-resident before rounds 📲
+
+❓ Neo-AEGIS or ESOPEC: which one changes your practice? Comment below 👇
+
+Ref: Reynolds JV, Preston SR, O'Neill B, et al. Trimodality therapy versus perioperative chemotherapy in the management of locally advanced adenocarcinoma of the oesophagus and oesophagogastric junction (Neo-AEGIS): an open-label, randomised, phase 3 trial. Lancet Gastroenterol Hepatol 2023;8:1015–1027.
+For education only. Not medical advice.
+
+#esophagealcancer #CROSS #surgicaloncology #surgeryresidents #landmarktrialssurg

@@ -1,0 +1,20 @@
+Oesophageal cancer has three stagings, not one: before treatment, after surgery, and after neoadjuvant therapy. Sounds new? The AJCC set it out in 2017, and it is still the current edition 📋
+
+AJCC Cancer Staging Manual, 8th edition: oesophagus and oesophago-gastric junction (Rice TW et al, J Thorac Oncol 2017), built from 22,654 patients at 33 centres on 6 continents (Worldwide Esophageal Cancer Collaboration).
+
+1️⃣ T by depth: Tis high-grade dysplasia; T1a lamina propria or muscularis mucosae; T1b submucosa; T2 muscularis propria; T3 adventitia; T4a pleura, pericardium, azygos vein, diaphragm or peritoneum; T4b aorta, vertebral body or trachea.
+2️⃣ N by count: N1 1–2, N2 3–6, N3 7 or more regional nodes; M1 distant metastasis. Grade G1–G3; G4 removed.
+3️⃣ The 2 cm rule: a tumour whose epicentre is no more than 2 cm into the gastric cardia is staged as oesophageal; further than 2 cm, as gastric.
+4️⃣ Three stagings: clinical (cTNM, before treatment), pathological (pTNM, surgery alone) and post-neoadjuvant (ypTNM). cTNM and pTNM have separate groups for squamous cell carcinoma and adenocarcinoma; ypTNM uses one set for both. Grade and location refine early node-negative pathological stages.
+5️⃣ ypTNM groups: ypI T0–2 N0; ypII T3 N0; ypIIIA T0–2 N1; ypIIIB T3 N1, T0–3 N2 or T4a N0; ypIVA T4a N1–2, T4b or N3; ypIVB M1. Any node left after therapy means at least stage III.
+
+Pairs with today's Neo-AEGIS trial. Tomorrow: AIM Dysplasia 🔜
+
+Send this to a co-resident before rounds 📲
+
+❓ Do your MDT reports use ypTNM after CROSS or FLOT? Comment below 👇
+
+Ref: Rice TW, Ishwaran H, Ferguson MK, Blackstone EH, Goldstraw P. Cancer of the esophagus and esophagogastric junction: an eighth edition staging primer. J Thorac Oncol 2017;12:36–42.
+For education only. Not medical advice.
+
+#esophagealcancer #cancerstaging #surgicaloncology #surgeryresidents #landmarktrialssurg
