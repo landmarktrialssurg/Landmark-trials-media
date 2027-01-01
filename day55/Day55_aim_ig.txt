@@ -1,0 +1,21 @@
+Barrett's oesophagus with dysplasia: burn the lining, or keep watching? The first sham-controlled trial of radiofrequency ablation answered 🔥
+
+AIM Dysplasia (NEJM 2009; 19 US centres): 127 patients with dysplastic Barrett's randomised 2:1 to radiofrequency ablation (n=84) or sham endoscopy (n=43); 64 with low-grade and 63 with high-grade dysplasia; stratified by grade and segment length (under 4 cm vs 4–8 cm). Ablation: HALO360 circumferential balloon, then HALO90 focal, up to 4 sessions at 0, 2, 4 and 9 months (mean 3.5). All patients took esomeprazole 40 mg twice daily.
+
+📊 Complete eradication of low-grade dysplasia at 12 months: 90.5% vs 22.7% (P<0.001)
+📊 Complete eradication of high-grade dysplasia: 81.0% vs 19.0% (P<0.001)
+📊 Complete eradication of intestinal metaplasia: 77.4% vs 2.3% (P<0.001)
+📊 Buried glands (subsquamous metaplasia) at 12 months: 5.1% vs 40.0%
+📊 Any progression: 3.6% vs 16.3% (P=0.03); any cancer: 1.2% vs 9.3% (P=0.045); high-grade to cancer: 2.4% vs 19.0% (P=0.04)
+📊 Strictures: 6% (5/84), all dilated; one upper GI bleed; no perforations or procedure-related deaths; chest pain settled within a week
+
+💡 Take-home: radiofrequency ablation eradicated dysplasia and Barrett's and cut progression to cancer, making endoscopic ablation the standard for high-grade dysplasia.
+
+Send this to a co-resident before rounds 📲
+
+❓ Do you ablate confirmed low-grade dysplasia, or survey it? Comment below 👇
+
+Ref: Shaheen NJ, Sharma P, Overholt BF, et al. Radiofrequency ablation in Barrett's esophagus with dysplasia. N Engl J Med 2009;360:2277–2288.
+For education only. Not medical advice.
+
+#barrettsesophagus #endoscopy #gastroenterology #surgeryresidents #landmarktrialssurg
