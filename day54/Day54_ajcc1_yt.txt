@@ -1,0 +1,21 @@
+The AJCC 8th edition stages oesophageal cancer with five facts, not three: T, N, M, grade and location. Sounds new? Published in 2017, still the current edition. Part 1 of 2: the categories 📋
+
+AJCC Cancer Staging Manual, 8th edition, chapter 16: oesophagus and oesophago-gastric junction (Rice TW et al; Worldwide Esophageal Cancer Collaboration, 22,654 patients).
+
+1️⃣ Which tumours: squamous cell carcinoma and variants, including adenosquamous, use the squamous system; adenocarcinoma has its own. Undifferentiated: test further; a glandular component = adenocarcinoma G3; a squamous component, or none, = squamous G3.
+2️⃣ Junction (2 cm rule): epicentre 2 cm or less into the gastric cardia = oesophageal staging; more than 2 cm = gastric staging, even if the junction is involved. Replaced the 7th edition's 5 cm rule.
+3️⃣ T: Tis high-grade dysplasia; T1a lamina propria or muscularis mucosae; T1b submucosa; T2 muscularis propria; T3 adventitia (no serosa); T4a pleura, pericardium, azygos vein, diaphragm or peritoneum; T4b aorta, vertebral body or airway.
+4️⃣ N by count of positive regional nodes (cervical paraoesophageal to coeliac): N1 1–2, N2 3–6, N3 7 or more. M1 distant metastasis.
+5️⃣ Grade. Adenocarcinoma: G1 more than 95% glands, G2 50–95%, G3 under 50%; G4 removed. Squamous: G1 keratinisation with pearls; G2 parakeratotic to poorly keratinising; G3 basal-like nests with central necrosis. Grade is used only in pathological stage groups.
+6️⃣ Location (squamous only), by epicentre: upper to the lower border of the azygos vein; middle to the lower border of the inferior pulmonary vein; lower to the stomach, including the junction.
+
+Pairs with today's Neo-AEGIS trial. Part 2, the stage groups, tomorrow 🔜
+
+Subscribe for a landmark surgical trial every day.
+
+❓ Which T category do you find hardest to call on EUS? Tell us in the comments.
+
+Ref: Rice TW, Ishwaran H, Ferguson MK, Blackstone EH, Goldstraw P. Cancer of the esophagus and esophagogastric junction: an eighth edition staging primer. J Thorac Oncol 2017;12:36–42.
+For education only. Not medical advice.
+
+#Shorts #esophagealcancer #cancerstaging

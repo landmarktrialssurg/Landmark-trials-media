@@ -1,0 +1,20 @@
+Same T, N and M, different stage: it depends on timing and cell type. Sounds new? AJCC 8th edition, 2017, still current. Part 2 of 2: the stage groups 📋
+
+1️⃣ Three classifications: cTNM (before treatment, no grade), pTNM (surgery alone) and ypTNM (after neoadjuvant therapy; AJCC only, not adopted by UICC). cTNM and pTNM have separate tables for squamous cell carcinoma and adenocarcinoma.
+2️⃣ Clinical, squamous: T1 N0–1 = I; T2 N0–1 = II; T3 N0 = II; T3 N1 or T1–3 N2 = III; T4 any N0–2, or any N3 = IVA; M1 = IVB; Tis = 0.
+3️⃣ Clinical, adenocarcinoma: T1 N0 = I; T1 N1 = IIA; T2 N0 = IIB; T2 N1, T3–4a N0–1 = III; T1–4a N2, T4b N0–2, any N3 = IVA; M1 = IVB.
+4️⃣ Pathological, adenocarcinoma (N0, grade decides): IA T1a G1/GX; IB T1a G2, T1b G1–2/GX; IC T1 G3, T2 G1–2; IIA T2 G3/GX; IIB T3 N0 and T1 N1.
+5️⃣ Pathological, squamous: IA T1a N0 G1/GX; IB T1a N0 G2–3, T1b N0, T2 N0 G1; IIA T2 N0 G2–3, T3 N0 lower, T3 N0 G1 upper/middle; IIB T3 N0 G2–3 upper/middle, T1 N1.
+6️⃣ Pathological, node-positive (both): IIIA T1 N2, T2 N1; IIIB T2 N2, T3 N1–2, T4a N0–1; IVA T4a N2, T4b N0–2, any N3; IVB M1.
+7️⃣ ypTNM (both cell types): I ypT0–2 N0; II T3 N0; IIIA T0–2 N1; IIIB T3 N1, T0–3 N2, T4a N0; IVA T4a N1–2 or NX, T4b N0–2, any N3; IVB M1. Any node left after therapy = stage III or more.
+
+Part 1 (the categories) was yesterday. Tomorrow: SURF 🔜
+
+Subscribe for a landmark surgical trial every day.
+
+❓ Do your MDT reports use ypTNM after CROSS or FLOT? Tell us in the comments.
+
+Ref: Rice TW, Ishwaran H, Ferguson MK, Blackstone EH, Goldstraw P. Cancer of the esophagus and esophagogastric junction: an eighth edition staging primer. J Thorac Oncol 2017;12:36–42.
+For education only. Not medical advice.
+
+#Shorts #esophagealcancer #cancerstaging
