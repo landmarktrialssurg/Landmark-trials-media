@@ -162,13 +162,14 @@ def k_timeline(img, d, sc, t):
 # ================================================================== episode 4 kinds: laparoscopic camera
 STEEL = (150, 160, 172); STEEL_D = (96, 106, 120); STEEL_L = (205, 212, 220)
 LIVER = (150, 60, 60); GB = (120, 160, 90); SCREEN = (20, 24, 30); GLASS = (170, 205, 230); FAT = (240, 215, 150)
-from lapview import base as _lapbase, tools as _laptools
+from lapview import base as _lapbase, tools as _laptools, labels as _laplabels
 def abdomen_view(d, box, k, t=0.0):
     """Anatomically styled laparoscopic view (liver, gallbladder, Calot's triangle) with moving instruments."""
     if k <= 0: return
     x0, y0, x1, y1 = [int(v) for v in box]; w, h = x1 - x0, y1 - y0
     im = _lapbase(w, h).copy(); dd = ImageDraw.Draw(im)
     _laptools(dd, (0, 0, w, h), lambda c: c, t)
+    if w >= 700: _laplabels(dd, (0, 0, w, h), lambda c: c, sans(max(14, int(20 * w / 800)), "Bold"))
     mask = im.split()[3].point(lambda p: int(p * clamp(k)))
     d._image.paste(im.convert("RGB"), (x0, y0), mask)
 def person(d, x, y, k, col=(90, 120, 150), s=1.0):

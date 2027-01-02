@@ -60,46 +60,59 @@ def base(w, h):
         _blob(c, x, y, r, r * 0.9, 0, [(0, (246, 218, 160, 0.95)), (0.7, (232, 192, 132, 0.8)), (1, (232, 192, 132, 0))])
     c.new_path(); c.move_to(720, 250); c.curve_to(740, 300, 745, 350, 735, 392); c.set_line_width(5); c.set_source_rgba(0.3, 0.1, 0.15, 0.6); c.stroke()
     # hepatoduodenal ligament / Calot fat below the gallbladder neck
-    for (x, y, rx, ry) in [(500, 400, 46, 30), (548, 394, 42, 28), (600, 404, 44, 30), (530, 430, 50, 30), (590, 436, 46, 28), (470, 428, 36, 26)]:
-        _blob(c, x, y, rx, ry, 0.1, [(0, (240, 214, 170, 0.95)), (0.7, (226, 190, 146, 0.85)), (1, (210, 160, 130, 0))])
-    # common bile duct (pale, greenish) at the base of segment 4, hepatic artery beside it
-    c.new_path(); c.move_to(585, 372); c.curve_to(590, 395, 585, 420, 575, 450); c.set_line_width(16); c.set_source_rgb(0.80, 0.80, 0.66); c.stroke()
-    c.new_path(); c.move_to(620, 378); c.curve_to(640, 395, 650, 420, 650, 450); c.set_line_width(7); c.set_source_rgb(0.80, 0.36, 0.36); c.stroke()
     # duodenum (enteric) rising from the bottom, right of centre
     _path(c, [(430, 470), (470, 420, 560, 400, 640, 412), (720, 424, 780, 450, 800, 470)])
     _rg(c, 620, 470, 20, 200, [(0, (214, 150, 150)), (1, (168, 104, 110))]); c.fill()
     c.set_source_rgba(0.7, 0.35, 0.4, 0.5); c.set_line_width(1.2)
     for i in range(6):
         c.new_path(); c.move_to(480 + i * 50, 470); c.curve_to(490 + i * 50, 445, 500 + i * 50, 430, 515 + i * 50, 420); c.stroke()
-    # --- GALLBLADDER: body running up out of the field (fundus retracted cephalad), neck narrowing to Calot's triangle
-    gb = [(430, -10), (480, -20, 560, -20, 600, -5), (620, 60, 630, 140, 615, 210), (600, 260, 570, 290, 560, 318),
-          (552, 336, 548, 350, 540, 362), (530, 372, 516, 372, 506, 360), (498, 340, 492, 320, 480, 300),
-          (450, 250, 420, 180, 418, 110), (416, 60, 420, 20, 430, -10)]
+    # --- CRITICAL VIEW OF SAFETY
+    # cystic plate: the liver bed exposed where the lower third of the gallbladder has been lifted off (smooth, paler, glistening)
+    plate = [(470, 236), (500, 236, 530, 246, 546, 262), (538, 300, 526, 350, 506, 390), (460, 396, 400, 396, 352, 392),
+             (370, 350, 420, 280, 470, 236)]
+    _path(c, plate)
+    _rg(c, 470, 320, 10, 120, [(0, (200, 150, 150, 0.95)), (0.6, (184, 126, 128, 0.85)), (1, (160, 100, 106, 0))], fx=480, fy=300); c.fill()
+    for (x, y, rx, ry) in [(470, 300, 30, 8), (500, 340, 22, 6), (440, 350, 18, 5)]:
+        _blob(c, x, y, rx, ry, -0.3, [(0, (255, 240, 244, 0.55)), (1, (255, 240, 244, 0))])
+    # thin fibrous peritoneal edges of the cleared triangle
+    c.set_source_rgba(0.96, 0.9, 0.86, 0.55); c.set_line_width(1.4)
+    for pts in [((400, 282), (390, 300), (384, 330), (392, 360)), ((548, 290), (560, 310), (562, 336), (552, 360))]:
+        c.new_path(); c.move_to(*pts[0]); c.curve_to(*pts[1], *pts[2], *pts[3]); c.stroke()
+    # common bile duct (partly seen, lower left) and the right hepatic artery behind the triangle
+    c.new_path(); c.move_to(306, 350); c.curve_to(312, 380, 318, 410, 326, 450); c.set_line_width(18); c.set_source_rgb(0.74, 0.76, 0.58); c.stroke()
+    c.new_path(); c.move_to(306, 350); c.curve_to(312, 380, 318, 410, 326, 450); c.set_line_width(5); c.set_source_rgba(1, 1, 0.9, 0.35); c.stroke()
+    # cystic duct: from the gallbladder neck down-left to join the bile duct (structure 1)
+    c.new_path(); c.move_to(506, 394); c.curve_to(460, 404, 390, 404, 318, 398); c.set_line_width(17); c.set_source_rgb(0.80, 0.78, 0.58); c.stroke()
+    c.new_path(); c.move_to(506, 392); c.curve_to(460, 400, 390, 400, 318, 394); c.set_line_width(4); c.set_source_rgba(1, 1, 0.92, 0.45); c.stroke()
+    # cystic artery: above the duct, running to the gallbladder wall, crossing in front of the cystic plate (structure 2)
+    c.new_path(); c.move_to(330, 352); c.curve_to(380, 340, 430, 330, 470, 330); c.curve_to(495, 330, 515, 334, 534, 330); c.set_line_width(7); c.set_source_rgb(0.76, 0.22, 0.24); c.stroke()
+    c.new_path(); c.move_to(330, 350); c.curve_to(380, 338, 430, 328, 470, 328); c.set_line_width(2); c.set_source_rgba(1, 0.8, 0.8, 0.5); c.stroke()
+    # Calot's (cystic) lymph node on the artery near the neck
+    _blob(c, 506, 330, 12, 9, 0.2, [(0, (230, 180, 160)), (0.8, (206, 150, 136)), (1, (206, 150, 136, 0))])
+    # --- GALLBLADDER (green): body up out of the field, fundus retracted cephalad; neck pulled laterally, lower third off the liver
+    gb = [(430, -10), (480, -20, 560, -20, 600, -5), (624, 60, 640, 140, 630, 210), (622, 260, 610, 300, 600, 330),
+          (590, 360, 566, 392, 536, 404), (516, 410, 500, 404, 498, 394), (500, 380, 516, 360, 526, 340),
+          (536, 310, 544, 284, 548, 262), (520, 220, 440, 170, 425, 110), (418, 60, 420, 20, 430, -10)]
     _path(c, gb)
-    _lg(c, 420, 0, 620, 0, [(0, (128, 140, 176)), (0.45, (168, 178, 210)), (0.8, (150, 160, 196)), (1, (112, 122, 160))]); c.fill_preserve()
+    _lg(c, 420, 0, 640, 0, [(0, (78, 110, 70)), (0.45, (128, 160, 96)), (0.8, (110, 142, 84)), (1, (70, 98, 62))]); c.fill_preserve()
     c.save(); c.clip()
-    # red serosal vessel network
     rv = random.Random(11)
-    for trunk in [((440, 20), 0.35), ((600, 30), 2.6), ((470, 200), 0.6), ((590, 180), 2.5), ((520, 60), 1.4)]:
+    for trunk in [((440, 20), 0.35), ((600, 30), 2.6), ((470, 160), 0.6), ((610, 180), 2.4), ((520, 60), 1.4)]:
         (x, y), a = trunk
         def branch(x, y, a, L, wdt, depth):
             if depth == 0 or L < 6: return
             n = 4; c.new_path(); c.move_to(x, y)
             for _ in range(n):
                 a += rv.uniform(-0.35, 0.35); x += math.cos(a) * L / n; y += math.sin(a) * L / n; c.line_to(x, y)
-            c.set_source_rgba(0.62, 0.16, 0.22, 0.75); c.set_line_width(wdt); c.stroke()
+            c.set_source_rgba(0.6, 0.18, 0.2, 0.6); c.set_line_width(wdt); c.stroke()
             branch(x, y, a + rv.uniform(0.3, 0.8), L * 0.62, wdt * 0.7, depth - 1); branch(x, y, a - rv.uniform(0.3, 0.8), L * 0.6, wdt * 0.7, depth - 1)
-        branch(x, y, a, 110, 2.6, 4)
-    # glossy wet sheen along the GB
-    _blob(c, 540, 150, 30, 120, 0.05, [(0, (240, 245, 255, 0.45)), (1, (240, 245, 255, 0))])
-    _blob(c, 555, 250, 14, 40, 0.3, [(0, (255, 255, 255, 0.5)), (1, (255, 255, 255, 0))])
+        branch(x, y, a, 100, 2.2, 4)
+    _blob(c, 540, 130, 30, 110, 0.05, [(0, (235, 255, 225, 0.4)), (1, (235, 255, 225, 0))])
+    _blob(c, 598, 280, 12, 40, 0.4, [(0, (255, 255, 255, 0.5)), (1, (255, 255, 255, 0))])
     c.restore()
-    _path(c, gb); c.set_source_rgba(0.3, 0.3, 0.45, 0.7); c.set_line_width(1.8); c.stroke()
-    # peritoneal fold at the neck + Mascagni's lymph node
-    _blob(c, 548, 336, 15, 20, 0.2, [(0, (226, 176, 164)), (0.8, (200, 144, 136)), (1, (200, 144, 136, 0))])
-    c.new_path(); c.move_to(506, 360); c.curve_to(520, 380, 540, 384, 560, 376); c.set_line_width(10); c.set_source_rgba(0.88, 0.78, 0.62, 0.9); c.stroke()
-    # cystic duct into the fat, towards the bile duct
-    c.new_path(); c.move_to(525, 372); c.curve_to(540, 392, 560, 400, 584, 398); c.set_line_width(9); c.set_source_rgb(0.86, 0.80, 0.62); c.stroke()
+    _path(c, gb); c.set_source_rgba(0.2, 0.3, 0.18, 0.8); c.set_line_width(1.8); c.stroke()
+    # free posterior edge of the lifted gallbladder casting a soft shadow onto the cystic plate
+    c.new_path(); c.move_to(502, 392); c.curve_to(520, 356, 538, 310, 548, 262); c.set_line_width(8); c.set_source_rgba(0.2, 0.08, 0.1, 0.25); c.stroke()
     # wet specular highlights across the liver and bowel
     for (cx_, cy_, n_, sp) in [(300, 150, 10, 60), (690, 190, 12, 40), (560, 410, 8, 50), (150, 260, 6, 50), (610, 300, 6, 30)]:
         for _ in range(n_):
@@ -132,6 +145,14 @@ def base(w, h):
     out.putalpha(fm)
     out = out.resize((w, h), Image.LANCZOS)
     _CACHE[key] = out; return out
+def labels(d, box, k_mix, font):
+    """CVS labels for the large view."""
+    x0, y0, x1, y1 = box; sx, sy = (x1 - x0) / 800.0, (y1 - y0) / 450.0
+    P = lambda x, y: (x0 + x * sx, y0 + y * sy)
+    for (tx, ty, px, py, lab) in [(150, 250, 360, 346, "Cystic artery"), (150, 300, 360, 400, "Cystic duct"), (170, 200, 470, 290, "Cystic plate")]:
+        d.line([P(tx + 160, ty + 12), P(px, py)], fill=k_mix((255, 255, 255)), width=max(1, int(2 * sx)))
+        d.text(P(tx, ty), lab, font=font, fill=k_mix((255, 255, 255)))
+    d.text(P(470, 414), "Critical view of safety", font=font, fill=k_mix((250, 205, 60)))
 def tools(d, box, k_mix, t=0.0):
     """Black instrument shafts like the reference: fundus grasper from upper left, Hartmann's grasper from the right."""
     x0, y0, x1, y1 = box; sx, sy = (x1 - x0) / 800.0, (y1 - y0) / 450.0
@@ -140,7 +161,7 @@ def tools(d, box, k_mix, t=0.0):
     blk, hi, jaw = k_mix((24, 24, 28)), k_mix((110, 110, 120)), k_mix((150, 156, 164))
     w = max(3, int(22 * sx)); j = max(2, int(7 * sx))
     for (a, b, tip1, tip2) in [((-20, 150), (425 + sw, 40), (440 + sw, 30), (444 + sw, 48)),
-                               ((820, 160), (560 - sw, 300), (548 - sw, 290), (548 - sw, 312))]:
+                               ((820, 240), (592 - sw, 376), (578 - sw, 366), (580 - sw, 388))]:
         d.line([P(*a), P(*b)], fill=blk, width=w)
         d.line([P(a[0], a[1] - 5), P(b[0], b[1] - 5)], fill=hi, width=max(1, int(3 * sx)))
         d.line([P(*b), P(*tip1)], fill=jaw, width=j); d.line([P(*b), P(*tip2)], fill=jaw, width=j)
