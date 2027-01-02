@@ -13,11 +13,11 @@ d.text((62, 618), "Kelling · Hopkins · Storz · Mouret", font=ital(40), fill=(
 x0, y0, x1, y1 = 760, 90, 1230, 420
 d.rounded_rectangle([x0 - 16, y0 - 16, x1 + 16, y1 + 16], 24, fill=(70, 78, 92))
 d.rounded_rectangle([x0, y0, x1, y1], 14, fill=(18, 20, 26))
-cx, cy, r = (x0 + x1) / 2, (y0 + y1) / 2, 150
-d.ellipse([cx - r * 1.3, cy - r, cx + r * 1.3, cy + r], fill=(190, 110, 100))
-d.chord([cx - r * 1.35, cy - r * 1.1, cx + r * 1.35, cy + r * 0.35], 180, 360, fill=(150, 60, 60))
-d.ellipse([cx - r * 0.35, cy - r * 0.25, cx + r * 0.25, cy + r * 0.45], fill=(120, 160, 90))
-d.line([x0 + 20, y1 - 20, cx - 10, cy + 30], fill=(205, 212, 220), width=14); d.line([x1 - 20, y1 - 30, cx + 35, cy + 10], fill=(205, 212, 220), width=14)
+sys.path.insert(0, "/home/claude/tech/lapcam")
+from lapview import base, tools
+v = base(x1 - x0, y1 - y0).copy(); tools(ImageDraw.Draw(v), (0, 0, x1 - x0, y1 - y0), lambda c: c, 0.0)
+im.paste(v.convert("RGB"), (x0, y0), v.split()[3]); d = ImageDraw.Draw(im)
+cx = (x0 + x1) / 2
 d.rectangle([cx - 20, y1 + 16, cx + 20, y1 + 80], fill=(70, 78, 92)); d.rounded_rectangle([cx - 120, y1 + 80, cx + 120, y1 + 100], 8, fill=(70, 78, 92))
 # laparoscope with camera head
 d.rectangle([700, 600, 1080, 624], fill=(150, 160, 172)); d.rectangle([1080, 585, 1120, 640], fill=(96, 106, 120))

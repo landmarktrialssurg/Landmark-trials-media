@@ -162,20 +162,15 @@ def k_timeline(img, d, sc, t):
 # ================================================================== episode 4 kinds: laparoscopic camera
 STEEL = (150, 160, 172); STEEL_D = (96, 106, 120); STEEL_L = (205, 212, 220)
 LIVER = (150, 60, 60); GB = (120, 160, 90); SCREEN = (20, 24, 30); GLASS = (170, 205, 230); FAT = (240, 215, 150)
+from lapview import base as _lapbase, tools as _laptools
 def abdomen_view(d, box, k, t=0.0):
-    """Stylised laparoscopic view: liver edge, gallbladder, instruments."""
-    x0, y0, x1, y1 = box; w, h = x1 - x0, y1 - y0
-    d.rounded_rectangle(box, 20, fill=mix(d._bg, SCREEN, k))
-    cx, cy = x0 + w / 2, y0 + h / 2; r = min(w, h) * 0.46
-    d.ellipse([cx - r * 1.25, cy - r, cx + r * 1.25, cy + r], fill=mix(d._bg, (190, 110, 100), k))
-    d.chord([cx - r * 1.3, cy - r * 1.1, cx + r * 1.3, cy + r * 0.35], 180, 360, fill=mix(d._bg, LIVER, k))
-    d.ellipse([cx - r * 0.35, cy - r * 0.25, cx + r * 0.25, cy + r * 0.45], fill=mix(d._bg, GB, k))
-    d.ellipse([cx - r * 0.9, cy + r * 0.3, cx - r * 0.3, cy + r * 0.8], fill=mix(d._bg, FAT, k))
-    sw = math.sin(t * 2) * 10
-    d.line([x0 + 20, y1 - 30, cx - r * 0.1 + sw, cy + r * 0.2], fill=mix(d._bg, STEEL_L, k), width=14)
-    d.line([x1 - 20, y1 - 40, cx + r * 0.2 - sw, cy + r * 0.05], fill=mix(d._bg, STEEL_L, k), width=14)
-    # vignette ring
-    d.ellipse([cx - r * 1.45, cy - r * 1.12, cx + r * 1.45, cy + r * 1.12], outline=mix(d._bg, SCREEN, k), width=int(r * 0.12))
+    """Anatomically styled laparoscopic view (liver, gallbladder, Calot's triangle) with moving instruments."""
+    if k <= 0: return
+    x0, y0, x1, y1 = [int(v) for v in box]; w, h = x1 - x0, y1 - y0
+    im = _lapbase(w, h).copy(); dd = ImageDraw.Draw(im)
+    _laptools(dd, (0, 0, w, h), lambda c: c, t)
+    mask = im.split()[3].point(lambda p: int(p * clamp(k)))
+    d._image.paste(im.convert("RGB"), (x0, y0), mask)
 def person(d, x, y, k, col=(90, 120, 150), s=1.0):
     d.ellipse([x - 38 * s, y - 38 * s, x + 38 * s, y + 38 * s], fill=mix(d._bg, col, k))
     d.rounded_rectangle([x - 70 * s, y + 50 * s, x + 70 * s, y + 230 * s], int(60 * s), fill=mix(d._bg, col, k))
