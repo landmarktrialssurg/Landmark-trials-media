@@ -1,0 +1,37 @@
+Today a gallbladder comes out while the whole team watches a screen. Forty years ago, only one person could see inside: the one with an eye pressed to the scope. This is the story of the laparoscopic camera.
+
+Chapters
+0:00 Surgery on a screen
+0:23 Series intro
+0:39 Chapter 1: Looking in
+1:21 Chapter 2: Light and lenses
+2:30 Chapter 3: The chip
+3:22 Chapter 4: Gallbladder revolution
+4:01 Chapter 5: Sharper and deeper
+4:39 Timeline and summary
+
+What you will learn
+• 1901: Georg Kelling looks inside a dog's abdomen with a cystoscope and air: celioscopy
+• 1910: Hans Christian Jacobaeus reports 17 laparoscopies in patients; 1929: Heinz Kalk's forward-viewing scope
+• 1959: Harold Hopkins patents the rod lens (long glass rods, thin air gaps; about 80 times the light)
+• 1960: Karl Storz's cold light source and glass-fibre cable; 1965: George Berci brings Hopkins and Storz together
+• 1980: Kurt Semm's automatic CO2 insufflator and the first laparoscopic appendectomy
+• The charge-coupled device (Boyle and Smith, Bell Labs), the three-chip camera, and the early-1980s chip camera on the eyepiece
+• 12 September 1985: Erich Mühe's Galloscope cholecystectomy; 17 March 1987: Philippe Mouret's video laparoscopic cholecystectomy in Lyon
+• Today: HD, 3D, 4K and near-infrared fluorescence; the camera assistant's job
+
+References
+• Alkatout I, et al. The development of laparoscopy: a historical overview. Front Surg 2021;8:799442.
+• Hargest R. Five thousand years of minimal access surgery: 1850 to 1990. J R Soc Med 2021.
+• Spaner SJ, Warnock GL. A brief history of endoscopy, laparoscopy, and laparoscopic surgery. J Laparoendosc Adv Surg Tech A 1997;7:369–73.
+• Litynski GS. Erich Mühe and the rejection of laparoscopic cholecystectomy (1985). JSLS 1998.
+• Litynski GS. Mouret, Dubois, and Perissat: the laparoscopic breakthrough in Europe (1987–1988). JSLS 1999.
+• Polychronidis A, et al. Twenty years of laparoscopic cholecystectomy: Philippe Mouret, March 17, 1987. JSLS 2008.
+• Boyle WS, Smith GE. Charge coupled semiconductor devices. Bell Syst Tech J 1970;49.
+• British Association of Urological Surgeons museum notes: Storz and Hopkins.
+
+All illustrations are original schematics. For education only.
+
+Subscribe for more on the technologies behind modern surgery, and a landmark surgical trial every day.
+
+#laparoscopy #surgicalhistory #minimallyinvasivesurgery
